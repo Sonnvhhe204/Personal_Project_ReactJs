@@ -1,0 +1,45 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header-wrapper {
+    background-color: rgb(71, 27, 112);
+    color: #cfbca6;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 20px;
+    border-bottom: 20px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;   
+}
+
+
+.menu li {
+    cursor: pointer;
+    position: relative; 
+    /* Để căn chỉnh đường gạch chân */
+}
+
+/* Tạo một đường gạch chân ẩn */
+.menu li::after {
+    content: '';
+    display: block;
+    width: 0;           /* Ban đầu độ rộng bằng 0 (ẩn) */
+    height: 2px;        /* Độ dày đường gạch */
+    background: white;
+    background-color: black;  /* Màu đường gạch */
+    transition: width 0.3s; /* Hiệu ứng chạy ra từ từ */
+    padding: 2px;
+       /* Cách chữ một chút */
+}
+
+/* Khi hover thì kéo dài đường gạch ra 100% */
+.menu li:hover::after {
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+}
